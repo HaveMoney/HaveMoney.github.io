@@ -1,0 +1,164 @@
+<!doctype html>
+<html lang="zh-TW">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex">
+<meta name="legal-version" content="2026-12-17">
+<!-- 由 tusizi.net 根据 src/content/legal 生成，不要在 App 里手改；改源文件后运行 ./gradlew syncLegal -->
+<title>星地圖第三方 SDK 清單</title>
+<style>
+:root{color-scheme:light dark;--ink:#1b1f2e;--muted:#5d6479;--line:#dfe3ec;--link:#2f45b5;--bg:#fff}
+@media (prefers-color-scheme:dark){:root{--ink:#e7e9f2;--muted:#a3a9c2;--line:#2d3350;--link:#9fb4ff;--bg:#0f1222}}
+*{box-sizing:border-box}
+body{margin:0;padding:16px 16px 32px;background:var(--bg);color:var(--ink);font:15px/1.75 -apple-system,"PingFang SC","Noto Sans CJK SC","Noto Sans SC",Roboto,sans-serif;word-wrap:break-word;overflow-wrap:anywhere}
+:lang(zh-TW) body{font-family:-apple-system,"PingFang TC","Noto Sans CJK TC","Noto Sans TC",Roboto,sans-serif}
+h1{font-size:21px;line-height:1.35;margin:0 0 4px}
+h2{font-size:17px;margin:28px 0 8px}
+h3{font-size:15px;margin:20px 0 6px}
+p,ul{margin:0 0 12px}
+ul{padding-left:1.3em}
+li{margin-bottom:6px}
+a{color:var(--link)}
+.updated{color:var(--muted);font-size:13px;margin-bottom:16px}
+.table{overflow-x:auto;margin:0 0 12px}
+table{border-collapse:collapse;min-width:100%;font-size:13px;line-height:1.55}
+th,td{border:1px solid var(--line);padding:6px 8px;text-align:left;vertical-align:top}
+th{white-space:nowrap}
+</style>
+</head>
+<body>
+<h1>星地圖第三方 SDK 清單</h1>
+<p class="updated">更新日期：2026-12-17</p>
+<p>為了實現功能和確保應用穩定執行，星地圖接入了以下第三方軟體開發套件（SDK）。第三方 SDK 可能因版本升級、政策調整等原因改變其資料處理方式，請以其官方說明為準。本應用如何處理您的資訊，見<a href="privacy.html">隱私政策</a>。</p>
+<h2>會處理個人資訊的 SDK</h2>
+<h3>穿山甲廣告 SDK</h3>
+<ul>
+<li><strong>提供方</strong>：北京巨量引擎網絡技術有限公司</li>
+<li><strong>套件名稱</strong>：com.bytedance.sdk.openadsdk，以及組成部分 com.bykv、com.byazt、com.yerli、com.tencent.turingfd</li>
+<li><strong>用途</strong>：廣告投放和反作弊。僅在您同意隱私政策之後初始化。</li>
+<li><strong>處理的資訊</strong>：OAID、Android ID、IP 位址、系統版本、網路類型；同意後可能讀取感測器清單，僅用於反作弊。Android ID 由本應用在前景讀取一次後提供，SDK 不自行讀取，背景和靜默狀態下不讀取。不讀取 IMEI、IMSI、MAC、已安裝應用清單和位置。</li>
+<li><strong>官網</strong>：<a href="https://www.csjplatform.com/">https://www.csjplatform.com/</a></li>
+<li><strong>隱私政策</strong>：<a href="https://www.csjplatform.com/privacy/partner">https://www.csjplatform.com/privacy/partner</a></li>
+</ul>
+<h2>不收集個人資訊的開源元件</h2>
+<p>以下元件只在手機本機執行，不單獨收集個人資訊。</p>
+<div class="table"><table>
+<thead>
+<tr>
+<th>名稱</th>
+<th>提供方</th>
+<th>用途</th>
+<th>連結</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>Android Jetpack（AndroidX）</td>
+<td>Google</td>
+<td>介面、生命週期、導覽、背景任務（WorkManager，用於天文圖定時下載）等基礎元件</td>
+<td><a href="https://developer.android.com/jetpack">https://developer.android.com/jetpack</a></td>
+</tr>
+<tr>
+<td>Material Components</td>
+<td>Google</td>
+<td>介面元件</td>
+<td><a href="https://github.com/material-components/material-components-android">https://github.com/material-components/material-components-android</a></td>
+</tr>
+<tr>
+<td>Kotlin、kotlinx.coroutines</td>
+<td>JetBrains</td>
+<td>程式語言與協程</td>
+<td><a href="https://kotlinlang.org">https://kotlinlang.org</a></td>
+</tr>
+<tr>
+<td>Hilt（Dagger）</td>
+<td>Google</td>
+<td>依賴注入</td>
+<td><a href="https://github.com/google/dagger">https://github.com/google/dagger</a></td>
+</tr>
+<tr>
+<td>OkHttp、Okio、Retrofit、Moshi</td>
+<td>Square</td>
+<td>網路請求與資料解析</td>
+<td><a href="https://square.github.io">https://square.github.io</a></td>
+</tr>
+<tr>
+<td>Gson</td>
+<td>Google</td>
+<td>資料解析</td>
+<td><a href="https://github.com/google/gson">https://github.com/google/gson</a></td>
+</tr>
+<tr>
+<td>jsoup</td>
+<td>Jonathan Hedley</td>
+<td>網頁內容解析</td>
+<td><a href="https://jsoup.org">https://jsoup.org</a></td>
+</tr>
+<tr>
+<td>Glide</td>
+<td>Bump Technologies</td>
+<td>圖片載入</td>
+<td><a href="https://github.com/bumptech/glide">https://github.com/bumptech/glide</a></td>
+</tr>
+<tr>
+<td>Lottie</td>
+<td>Airbnb</td>
+<td>動畫</td>
+<td><a href="https://github.com/airbnb/lottie-android">https://github.com/airbnb/lottie-android</a></td>
+</tr>
+<tr>
+<td>PhotoView、Zoomage、subsampling-scale-image-view</td>
+<td>Chris Banes、Jeffrey Sibbold、Dave Morrissey</td>
+<td>圖片縮放與大圖檢視</td>
+<td><a href="https://github.com/davemorrissey/subsampling-scale-image-view">https://github.com/davemorrissey/subsampling-scale-image-view</a></td>
+</tr>
+<tr>
+<td>OkDownload</td>
+<td>流利說</td>
+<td>天文圖片下載</td>
+<td><a href="https://github.com/lingochamp/okdownload">https://github.com/lingochamp/okdownload</a></td>
+</tr>
+<tr>
+<td>BaseRecyclerViewAdapterHelper</td>
+<td>CymChad</td>
+<td>清單</td>
+<td><a href="https://github.com/CymChad/BaseRecyclerViewAdapterHelper">https://github.com/CymChad/BaseRecyclerViewAdapterHelper</a></td>
+</tr>
+<tr>
+<td>CircleImageView</td>
+<td>Henning Dodenhof</td>
+<td>圓形圖片</td>
+<td><a href="https://github.com/hdodenhof/CircleImageView">https://github.com/hdodenhof/CircleImageView</a></td>
+</tr>
+<tr>
+<td>StarSky</td>
+<td>jianwuch</td>
+<td>星空流星背景動畫</td>
+<td><a href="https://github.com/jianwuch/StarSky">https://github.com/jianwuch/StarSky</a></td>
+</tr>
+<tr>
+<td>predict4java</td>
+<td>David A. B. Johnson</td>
+<td>在手機上計算太空站位置和過境（MIT 授權）。軌道根數在開啟太空站頁時從 Celestrak 取得</td>
+<td><a href="https://github.com/g4dpz/predict4java">https://github.com/g4dpz/predict4java</a></td>
+</tr>
+</tbody></table></div>
+<h2>開源資料</h2>
+<div class="table"><table>
+<thead>
+<tr>
+<th>名稱</th>
+<th>版權與授權</th>
+<th>用途</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>D3-Celestial 星表</td>
+<td>Copyright (c) 2015 Olaf Frohn，BSD 3-Clause</td>
+<td>星空頁的恆星位置、亮度、顏色、星座連線與中文名稱，離線使用。資料源自 XHIP（Anderson &amp; Francis, 2012, VizieR V/137D）</td>
+</tr>
+</tbody></table></div>
+<p>更多資料和圖片來源，見應用內「關於星地圖 → 資料與圖片來源」。</p>
+
+</body>
+</html>

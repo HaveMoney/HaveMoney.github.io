@@ -1,0 +1,164 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex">
+<meta name="legal-version" content="2026-12-17">
+<!-- 由 tusizi.net 根据 src/content/legal 生成，不要在 App 里手改；改源文件后运行 ./gradlew syncLegal -->
+<title>Star Map Third-Party SDK List</title>
+<style>
+:root{color-scheme:light dark;--ink:#1b1f2e;--muted:#5d6479;--line:#dfe3ec;--link:#2f45b5;--bg:#fff}
+@media (prefers-color-scheme:dark){:root{--ink:#e7e9f2;--muted:#a3a9c2;--line:#2d3350;--link:#9fb4ff;--bg:#0f1222}}
+*{box-sizing:border-box}
+body{margin:0;padding:16px 16px 32px;background:var(--bg);color:var(--ink);font:15px/1.75 -apple-system,"PingFang SC","Noto Sans CJK SC","Noto Sans SC",Roboto,sans-serif;word-wrap:break-word;overflow-wrap:anywhere}
+:lang(zh-TW) body{font-family:-apple-system,"PingFang TC","Noto Sans CJK TC","Noto Sans TC",Roboto,sans-serif}
+h1{font-size:21px;line-height:1.35;margin:0 0 4px}
+h2{font-size:17px;margin:28px 0 8px}
+h3{font-size:15px;margin:20px 0 6px}
+p,ul{margin:0 0 12px}
+ul{padding-left:1.3em}
+li{margin-bottom:6px}
+a{color:var(--link)}
+.updated{color:var(--muted);font-size:13px;margin-bottom:16px}
+.table{overflow-x:auto;margin:0 0 12px}
+table{border-collapse:collapse;min-width:100%;font-size:13px;line-height:1.55}
+th,td{border:1px solid var(--line);padding:6px 8px;text-align:left;vertical-align:top}
+th{white-space:nowrap}
+</style>
+</head>
+<body>
+<h1>Star Map Third-Party SDK List</h1>
+<p class="updated">Last updated: 2026-12-17</p>
+<p>Star Map uses the third-party software development kits (SDKs) below to provide its features and keep the app stable. A third-party SDK may change how it handles data after an update or policy change; its own documentation is authoritative. For how the app handles your information, see the <a href="privacy.html">privacy policy</a>.</p>
+<h2>SDKs that handle personal information</h2>
+<h3>Pangle (CSJ) ad SDK</h3>
+<ul>
+<li><strong>Provider</strong>: Beijing Juliang Engine Network Technology Co., Ltd.</li>
+<li><strong>Packages</strong>: com.bytedance.sdk.openadsdk, with components com.bykv, com.byazt, com.yerli and com.tencent.turingfd</li>
+<li><strong>Purpose</strong>: ad delivery and anti-fraud. Starts only after you accept the privacy policy.</li>
+<li><strong>Information</strong>: OAID, Android ID, IP address, OS version and network type; after you accept, it may read the sensor list for anti-fraud only. The Android ID is read once by the app in the foreground and passed to the SDK; the SDK does not read it itself and nothing is read in the background. IMEI, IMSI, MAC, the installed-app list and location are not read.</li>
+<li><strong>Website</strong>: <a href="https://www.csjplatform.com/">https://www.csjplatform.com/</a></li>
+<li><strong>Privacy policy</strong>: <a href="https://www.csjplatform.com/privacy/partner">https://www.csjplatform.com/privacy/partner</a></li>
+</ul>
+<h2>Open-source components that collect no personal information</h2>
+<p>These components run only on your phone and do not collect personal information on their own.</p>
+<div class="table"><table>
+<thead>
+<tr>
+<th>Name</th>
+<th>Provider</th>
+<th>Purpose</th>
+<th>Link</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>Android Jetpack (AndroidX)</td>
+<td>Google</td>
+<td>UI, lifecycle, navigation and background work (WorkManager, for scheduled picture downloads)</td>
+<td><a href="https://developer.android.com/jetpack">https://developer.android.com/jetpack</a></td>
+</tr>
+<tr>
+<td>Material Components</td>
+<td>Google</td>
+<td>UI components</td>
+<td><a href="https://github.com/material-components/material-components-android">https://github.com/material-components/material-components-android</a></td>
+</tr>
+<tr>
+<td>Kotlin, kotlinx.coroutines</td>
+<td>JetBrains</td>
+<td>Language and coroutines</td>
+<td><a href="https://kotlinlang.org">https://kotlinlang.org</a></td>
+</tr>
+<tr>
+<td>Hilt (Dagger)</td>
+<td>Google</td>
+<td>Dependency injection</td>
+<td><a href="https://github.com/google/dagger">https://github.com/google/dagger</a></td>
+</tr>
+<tr>
+<td>OkHttp, Okio, Retrofit, Moshi</td>
+<td>Square</td>
+<td>Networking and data parsing</td>
+<td><a href="https://square.github.io">https://square.github.io</a></td>
+</tr>
+<tr>
+<td>Gson</td>
+<td>Google</td>
+<td>Data parsing</td>
+<td><a href="https://github.com/google/gson">https://github.com/google/gson</a></td>
+</tr>
+<tr>
+<td>jsoup</td>
+<td>Jonathan Hedley</td>
+<td>Web content parsing</td>
+<td><a href="https://jsoup.org">https://jsoup.org</a></td>
+</tr>
+<tr>
+<td>Glide</td>
+<td>Bump Technologies</td>
+<td>Image loading</td>
+<td><a href="https://github.com/bumptech/glide">https://github.com/bumptech/glide</a></td>
+</tr>
+<tr>
+<td>Lottie</td>
+<td>Airbnb</td>
+<td>Animation</td>
+<td><a href="https://github.com/airbnb/lottie-android">https://github.com/airbnb/lottie-android</a></td>
+</tr>
+<tr>
+<td>PhotoView, Zoomage, subsampling-scale-image-view</td>
+<td>Chris Banes, Jeffrey Sibbold, Dave Morrissey</td>
+<td>Image zoom and large-image viewing</td>
+<td><a href="https://github.com/davemorrissey/subsampling-scale-image-view">https://github.com/davemorrissey/subsampling-scale-image-view</a></td>
+</tr>
+<tr>
+<td>OkDownload</td>
+<td>Liulishuo</td>
+<td>Picture downloads</td>
+<td><a href="https://github.com/lingochamp/okdownload">https://github.com/lingochamp/okdownload</a></td>
+</tr>
+<tr>
+<td>BaseRecyclerViewAdapterHelper</td>
+<td>CymChad</td>
+<td>Lists</td>
+<td><a href="https://github.com/CymChad/BaseRecyclerViewAdapterHelper">https://github.com/CymChad/BaseRecyclerViewAdapterHelper</a></td>
+</tr>
+<tr>
+<td>CircleImageView</td>
+<td>Henning Dodenhof</td>
+<td>Round images</td>
+<td><a href="https://github.com/hdodenhof/CircleImageView">https://github.com/hdodenhof/CircleImageView</a></td>
+</tr>
+<tr>
+<td>StarSky</td>
+<td>jianwuch</td>
+<td>Starry background animation</td>
+<td><a href="https://github.com/jianwuch/StarSky">https://github.com/jianwuch/StarSky</a></td>
+</tr>
+<tr>
+<td>predict4java</td>
+<td>David A. B. Johnson</td>
+<td>Calculates space station position and passes on your phone (MIT license). Orbital elements are fetched from Celestrak when you open the space station page</td>
+<td><a href="https://github.com/g4dpz/predict4java">https://github.com/g4dpz/predict4java</a></td>
+</tr>
+</tbody></table></div>
+<h2>Open data</h2>
+<div class="table"><table>
+<thead>
+<tr>
+<th>Name</th>
+<th>Copyright and license</th>
+<th>Purpose</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>D3-Celestial star catalog</td>
+<td>Copyright (c) 2015 Olaf Frohn, BSD 3-Clause</td>
+<td>Star positions, brightness, colors, constellation lines and Chinese names in the sky view, used offline. Derived from XHIP (Anderson &amp; Francis, 2012, VizieR V/137D)</td>
+</tr>
+</tbody></table></div>
+<p>For more data and image sources, see &quot;About Star Map → Data and image sources&quot; in the app.</p>
+
+</body>
+</html>

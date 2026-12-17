@@ -1,0 +1,144 @@
+<!DOCTYPE html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover"><title>Star Map Third-Party SDK List · Tusizi</title><meta name="description" content="Star Map Third-Party SDK List"><link rel="canonical" href="https://tusizi.net/en/apps/starmap/sdk/"><link rel="alternate" hreflang="zh-CN" href="https://tusizi.net/zh-hans/apps/starmap/sdk/"><link rel="alternate" hreflang="zh-TW" href="https://tusizi.net/zh-hant/apps/starmap/sdk/"><link rel="alternate" hreflang="en" href="https://tusizi.net/en/apps/starmap/sdk/"><link rel="alternate" hreflang="x-default" href="https://tusizi.net/"><link rel="icon" href="/favicon.svg" type="image/svg+xml"><meta name="color-scheme" content="light dark"><meta property="og:type" content="website"><meta property="og:title" content="Star Map Third-Party SDK List · Tusizi"><meta property="og:description" content="Star Map Third-Party SDK List"><meta property="og:url" content="https://tusizi.net/en/apps/starmap/sdk/"><meta property="og:locale" content="en"><link rel="stylesheet" href="/_astro/global.BF9iK7xg.css"></head><body><a class="skip" href="#main">Skip to content</a><header class="site-header"><div class="wrap bar"><a class="brand" href="/en/"><img src="/favicon.svg" alt="" width="28" height="28"><span>Tusizi</span></a><nav aria-label="Apps"><a href="/en/#apps">Apps</a><a href="/en/about/">About</a></nav><details class="lang"><summary aria-label="Language"><svg viewBox="0 0 24 24" width="18" height="18" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-width="1.8" d="M12 3a9 9 0 1 0 0 18 9 9 0 0 0 0-18Zm-9 9h18M12 3c2.5 2.6 3.8 5.6 3.8 9s-1.3 6.4-3.8 9c-2.5-2.6-3.8-5.6-3.8-9S9.5 5.6 12 3Z"></path></svg><span>English</span></summary><ul><li><a href="/zh-hans/apps/starmap/sdk/" hreflang="zh-CN" lang="zh-CN" data-lang="zh-hans">简体中文</a></li><li><a href="/zh-hant/apps/starmap/sdk/" hreflang="zh-TW" lang="zh-TW" data-lang="zh-hant">繁體中文</a></li><li><a href="/en/apps/starmap/sdk/" hreflang="en" lang="en" data-lang="en" aria-current="true">English</a></li></ul></details></div></header><main id="main"><div class="wrap section legal"><p class="crumb"><a href="/en/apps/starmap/">← Star Map</a></p><h1>Star Map Third-Party SDK List</h1><p class="note">Last updated: 2026-12-17</p><div class="panel version"><p>This app uses different ad services on Google Play and in mainland China app stores, so each version has its own document.</p><p style="margin:0">This page: <strong>Google Play and international version</strong> ·Other version: <a href="/en/apps/starmap/sdk/china/">Mainland China app store version</a></p></div><article class="prose"><p>Star Map uses the third-party software development kits (SDKs) below to provide its features and keep the app stable. A third-party SDK may change how it handles data after an update or policy change; its own documentation is authoritative. For how the app handles your information, see the <a href="/en/apps/starmap/privacy/">privacy policy</a>.</p>
+<h2>SDKs that handle personal information</h2>
+<h3>Google Mobile Ads SDK (AdMob)</h3>
+<ul>
+<li><strong>Provider</strong>: Google LLC</li>
+<li><strong>Package</strong>: com.google.android.gms.ads</li>
+<li><strong>Purpose</strong>: ad delivery, ad measurement and fraud prevention. Starts only after you accept the privacy policy.</li>
+<li><strong>Information</strong>: advertising ID, App Set ID, IP address, device model, OS version, network type, ad impressions and clicks, and crash and performance logs.</li>
+<li><strong>Privacy policy</strong>: <a href="https://policies.google.com/privacy">https://policies.google.com/privacy</a></li>
+</ul>
+<h3>Google User Messaging Platform (UMP)</h3>
+<ul>
+<li><strong>Provider</strong>: Google LLC</li>
+<li><strong>Package</strong>: com.google.android.ump</li>
+<li><strong>Purpose</strong>: shows the ad consent form in the European Economic Area, the UK, Switzerland and similar regions, and stores your choice.</li>
+<li><strong>Information</strong>: your consent choice, IP address (to determine your region) and device identifiers.</li>
+<li><strong>Privacy policy</strong>: <a href="https://policies.google.com/privacy">https://policies.google.com/privacy</a></li>
+</ul>
+<h2>Open-source components that collect no personal information</h2>
+<p>These components run only on your phone and do not collect personal information on their own.</p>
+<div class="table"><table>
+<thead>
+<tr>
+<th>Name</th>
+<th>Provider</th>
+<th>Purpose</th>
+<th>Link</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>Android Jetpack (AndroidX)</td>
+<td>Google</td>
+<td>UI, lifecycle, navigation and background work (WorkManager, for scheduled picture downloads)</td>
+<td><a href="https://developer.android.com/jetpack">https://developer.android.com/jetpack</a></td>
+</tr>
+<tr>
+<td>Material Components</td>
+<td>Google</td>
+<td>UI components</td>
+<td><a href="https://github.com/material-components/material-components-android">https://github.com/material-components/material-components-android</a></td>
+</tr>
+<tr>
+<td>Kotlin, kotlinx.coroutines</td>
+<td>JetBrains</td>
+<td>Language and coroutines</td>
+<td><a href="https://kotlinlang.org">https://kotlinlang.org</a></td>
+</tr>
+<tr>
+<td>Hilt (Dagger)</td>
+<td>Google</td>
+<td>Dependency injection</td>
+<td><a href="https://github.com/google/dagger">https://github.com/google/dagger</a></td>
+</tr>
+<tr>
+<td>OkHttp, Okio, Retrofit, Moshi</td>
+<td>Square</td>
+<td>Networking and data parsing</td>
+<td><a href="https://square.github.io">https://square.github.io</a></td>
+</tr>
+<tr>
+<td>Gson</td>
+<td>Google</td>
+<td>Data parsing</td>
+<td><a href="https://github.com/google/gson">https://github.com/google/gson</a></td>
+</tr>
+<tr>
+<td>jsoup</td>
+<td>Jonathan Hedley</td>
+<td>Web content parsing</td>
+<td><a href="https://jsoup.org">https://jsoup.org</a></td>
+</tr>
+<tr>
+<td>Glide</td>
+<td>Bump Technologies</td>
+<td>Image loading</td>
+<td><a href="https://github.com/bumptech/glide">https://github.com/bumptech/glide</a></td>
+</tr>
+<tr>
+<td>Lottie</td>
+<td>Airbnb</td>
+<td>Animation</td>
+<td><a href="https://github.com/airbnb/lottie-android">https://github.com/airbnb/lottie-android</a></td>
+</tr>
+<tr>
+<td>PhotoView, Zoomage, subsampling-scale-image-view</td>
+<td>Chris Banes, Jeffrey Sibbold, Dave Morrissey</td>
+<td>Image zoom and large-image viewing</td>
+<td><a href="https://github.com/davemorrissey/subsampling-scale-image-view">https://github.com/davemorrissey/subsampling-scale-image-view</a></td>
+</tr>
+<tr>
+<td>OkDownload</td>
+<td>Liulishuo</td>
+<td>Picture downloads</td>
+<td><a href="https://github.com/lingochamp/okdownload">https://github.com/lingochamp/okdownload</a></td>
+</tr>
+<tr>
+<td>BaseRecyclerViewAdapterHelper</td>
+<td>CymChad</td>
+<td>Lists</td>
+<td><a href="https://github.com/CymChad/BaseRecyclerViewAdapterHelper">https://github.com/CymChad/BaseRecyclerViewAdapterHelper</a></td>
+</tr>
+<tr>
+<td>CircleImageView</td>
+<td>Henning Dodenhof</td>
+<td>Round images</td>
+<td><a href="https://github.com/hdodenhof/CircleImageView">https://github.com/hdodenhof/CircleImageView</a></td>
+</tr>
+<tr>
+<td>StarSky</td>
+<td>jianwuch</td>
+<td>Starry background animation</td>
+<td><a href="https://github.com/jianwuch/StarSky">https://github.com/jianwuch/StarSky</a></td>
+</tr>
+<tr>
+<td>predict4java</td>
+<td>David A. B. Johnson</td>
+<td>Calculates space station position and passes on your phone (MIT license). Orbital elements are fetched from Celestrak when you open the space station page</td>
+<td><a href="https://github.com/g4dpz/predict4java">https://github.com/g4dpz/predict4java</a></td>
+</tr>
+</tbody></table></div>
+<h2>Open data</h2>
+<div class="table"><table>
+<thead>
+<tr>
+<th>Name</th>
+<th>Copyright and license</th>
+<th>Purpose</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>D3-Celestial star catalog</td>
+<td>Copyright (c) 2015 Olaf Frohn, BSD 3-Clause</td>
+<td>Star positions, brightness, colors, constellation lines and Chinese names in the sky view, used offline. Derived from XHIP (Anderson &amp; Francis, 2012, VizieR V/137D)</td>
+</tr>
+</tbody></table></div>
+<p>For more data and image sources, see &quot;About Star Map → Data and image sources&quot; in the app.</p>
+</article></div></main><footer class="site-footer"><div class="wrap"><p>© 2026 Guizhou Cuscuta Science and Technology Co., Ltd. · All rights reserved</p></div></footer><script>
+      // 记住用户手动选的语言，下次打开根路径 / 时直接进这个语言。
+      document.querySelectorAll('[data-lang]').forEach((a) =>
+        a.addEventListener('click', () => {
+          try { localStorage.setItem('lang', a.dataset.lang); } catch (e) {}
+        }),
+      );
+    </script></body></html>
