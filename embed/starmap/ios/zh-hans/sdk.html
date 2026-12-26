@@ -1,0 +1,118 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex">
+<meta name="legal-version" content="2026-12-26">
+<!-- 由 tusizi.net 根据 src/content/legal 生成，不要在 App 里手改；改源文件后运行 ./gradlew syncLegal -->
+<title>星地图第三方组件清单（iOS 版）</title>
+<style>
+:root{color-scheme:light dark;--ink:#1b1f2e;--muted:#5d6479;--line:#dfe3ec;--link:#2f45b5;--bg:#fff}
+@media (prefers-color-scheme:dark){:root{--ink:#e7e9f2;--muted:#a3a9c2;--line:#2d3350;--link:#9fb4ff;--bg:#0f1222}}
+*{box-sizing:border-box}
+body{margin:0;padding:16px 16px 32px;background:var(--bg);color:var(--ink);font:15px/1.75 -apple-system,"PingFang SC","Noto Sans CJK SC","Noto Sans SC",Roboto,sans-serif;word-wrap:break-word;overflow-wrap:anywhere}
+:lang(zh-TW) body{font-family:-apple-system,"PingFang TC","Noto Sans CJK TC","Noto Sans TC",Roboto,sans-serif}
+h1{font-size:21px;line-height:1.35;margin:0 0 4px}
+h2{font-size:17px;margin:28px 0 8px}
+h3{font-size:15px;margin:20px 0 6px}
+p,ul{margin:0 0 12px}
+ul{padding-left:1.3em}
+li{margin-bottom:6px}
+a{color:var(--link)}
+.updated{color:var(--muted);font-size:13px;margin-bottom:16px}
+.table{overflow-x:auto;margin:0 0 12px}
+table{border-collapse:collapse;min-width:100%;font-size:13px;line-height:1.55}
+th,td{border:1px solid var(--line);padding:6px 8px;text-align:left;vertical-align:top}
+th{white-space:nowrap}
+</style>
+</head>
+<body>
+<h1>星地图第三方组件清单（iOS 版）</h1>
+<p class="updated">更新日期：2026-12-26</p>
+<p>星地图 iOS 版没有接入广告、统计、推送、登录或支付 SDK，也没有任何会收集个人信息的第三方 SDK。本应用如何处理您的信息，见<a href="privacy.html">隐私政策</a>。</p>
+<h2>打包在应用里的开源组件</h2>
+<p>以下组件只在手机本地运行，不联网，不收集个人信息。</p>
+<div class="table"><table>
+<thead>
+<tr>
+<th>名称</th>
+<th>提供方与许可</th>
+<th>用途</th>
+<th>链接</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>Kotlin 标准库</td>
+<td>JetBrains，Apache 2.0</td>
+<td>天文计算和数据解析</td>
+<td><a href="https://kotlinlang.org">https://kotlinlang.org</a></td>
+</tr>
+<tr>
+<td>kotlinx.serialization</td>
+<td>JetBrains，Apache 2.0</td>
+<td>解析 JSON 数据</td>
+<td><a href="https://github.com/Kotlin/kotlinx.serialization">https://github.com/Kotlin/kotlinx.serialization</a></td>
+</tr>
+<tr>
+<td>Chakra Petch 字体</td>
+<td>Cadson Demak，SIL OFL 1.1</td>
+<td>数字和英文代号</td>
+<td><a href="https://github.com/cadsondemak/Chakra-Petch">https://github.com/cadsondemak/Chakra-Petch</a></td>
+</tr>
+<tr>
+<td>Phosphor Icons</td>
+<td>Phosphor Icons，MIT</td>
+<td>功能图标</td>
+<td><a href="https://phosphoricons.com">https://phosphoricons.com</a></td>
+</tr>
+</tbody></table></div>
+<h2>使用时从网站加载的网页组件</h2>
+<p>只在打开对应页面时加载，不在安装包里。对方会看到您的 IP 地址等常规网络信息，访问统计、行为记录和 Cookie 已被拦截。</p>
+<div class="table"><table>
+<thead>
+<tr>
+<th>名称</th>
+<th>提供方</th>
+<th>用途</th>
+<th>链接</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>Aladin Lite</td>
+<td>斯特拉斯堡天文数据中心（CDS）</td>
+<td>目标详情的巡天实拍图</td>
+<td><a href="https://aladin.cds.unistra.fr">https://aladin.cds.unistra.fr</a></td>
+</tr>
+<tr>
+<td>jQuery</td>
+<td>OpenJS Foundation，MIT</td>
+<td>Aladin Lite 依赖的网页组件</td>
+<td><a href="https://jquery.com">https://jquery.com</a></td>
+</tr>
+<tr>
+<td>腾讯“地球”网页</td>
+<td>腾讯</td>
+<td>首页的地球</td>
+<td><a href="https://wa.qq.com">https://wa.qq.com</a></td>
+</tr>
+</tbody></table></div>
+<h2>开源数据</h2>
+<div class="table"><table>
+<thead>
+<tr>
+<th>名称</th>
+<th>版权与许可</th>
+<th>用途</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>D3-Celestial 星表</td>
+<td>Copyright (c) 2015 Olaf Frohn，BSD 3-Clause</td>
+<td>星空页的恒星位置、亮度、颜色、星座连线与中文名称，离线使用。数据源自 XHIP（Anderson &amp; Francis, 2012, VizieR V/137D）</td>
+</tr>
+</tbody></table></div>
+<p>更多数据和图片来源，见应用内“关于星地图 → 数据与图片来源”。</p>
+
+</body>
+</html>

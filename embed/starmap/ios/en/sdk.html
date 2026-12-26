@@ -1,0 +1,118 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex">
+<meta name="legal-version" content="2026-12-26">
+<!-- 由 tusizi.net 根据 src/content/legal 生成，不要在 App 里手改；改源文件后运行 ./gradlew syncLegal -->
+<title>Star Map Third-Party Components (iOS)</title>
+<style>
+:root{color-scheme:light dark;--ink:#1b1f2e;--muted:#5d6479;--line:#dfe3ec;--link:#2f45b5;--bg:#fff}
+@media (prefers-color-scheme:dark){:root{--ink:#e7e9f2;--muted:#a3a9c2;--line:#2d3350;--link:#9fb4ff;--bg:#0f1222}}
+*{box-sizing:border-box}
+body{margin:0;padding:16px 16px 32px;background:var(--bg);color:var(--ink);font:15px/1.75 -apple-system,"PingFang SC","Noto Sans CJK SC","Noto Sans SC",Roboto,sans-serif;word-wrap:break-word;overflow-wrap:anywhere}
+:lang(zh-TW) body{font-family:-apple-system,"PingFang TC","Noto Sans CJK TC","Noto Sans TC",Roboto,sans-serif}
+h1{font-size:21px;line-height:1.35;margin:0 0 4px}
+h2{font-size:17px;margin:28px 0 8px}
+h3{font-size:15px;margin:20px 0 6px}
+p,ul{margin:0 0 12px}
+ul{padding-left:1.3em}
+li{margin-bottom:6px}
+a{color:var(--link)}
+.updated{color:var(--muted);font-size:13px;margin-bottom:16px}
+.table{overflow-x:auto;margin:0 0 12px}
+table{border-collapse:collapse;min-width:100%;font-size:13px;line-height:1.55}
+th,td{border:1px solid var(--line);padding:6px 8px;text-align:left;vertical-align:top}
+th{white-space:nowrap}
+</style>
+</head>
+<body>
+<h1>Star Map Third-Party Components (iOS)</h1>
+<p class="updated">Last updated: 2026-12-26</p>
+<p>The iOS version of Star Map contains no advertising, analytics, push, sign-in or payment SDK, and no third-party SDK that collects personal information. For how the app handles your information, see the <a href="privacy.html">privacy policy</a>.</p>
+<h2>Open-source components built into the app</h2>
+<p>These run only on your phone. They do not go online or collect personal information.</p>
+<div class="table"><table>
+<thead>
+<tr>
+<th>Name</th>
+<th>Provider and license</th>
+<th>Used for</th>
+<th>Link</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>Kotlin standard library</td>
+<td>JetBrains, Apache 2.0</td>
+<td>Astronomy calculations and data parsing</td>
+<td><a href="https://kotlinlang.org">https://kotlinlang.org</a></td>
+</tr>
+<tr>
+<td>kotlinx.serialization</td>
+<td>JetBrains, Apache 2.0</td>
+<td>Reading JSON data</td>
+<td><a href="https://github.com/Kotlin/kotlinx.serialization">https://github.com/Kotlin/kotlinx.serialization</a></td>
+</tr>
+<tr>
+<td>Chakra Petch font</td>
+<td>Cadson Demak, SIL OFL 1.1</td>
+<td>Numbers and codes</td>
+<td><a href="https://github.com/cadsondemak/Chakra-Petch">https://github.com/cadsondemak/Chakra-Petch</a></td>
+</tr>
+<tr>
+<td>Phosphor Icons</td>
+<td>Phosphor Icons, MIT</td>
+<td>Interface icons</td>
+<td><a href="https://phosphoricons.com">https://phosphoricons.com</a></td>
+</tr>
+</tbody></table></div>
+<h2>Web components loaded when needed</h2>
+<p>These load only when you open the related page and are not part of the installed app. Their servers see ordinary network details such as your IP address. Visit statistics, activity logging and cookies are blocked.</p>
+<div class="table"><table>
+<thead>
+<tr>
+<th>Name</th>
+<th>Provider</th>
+<th>Used for</th>
+<th>Link</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>Aladin Lite</td>
+<td>Strasbourg astronomical Data Center (CDS)</td>
+<td>Survey images of targets</td>
+<td><a href="https://aladin.cds.unistra.fr">https://aladin.cds.unistra.fr</a></td>
+</tr>
+<tr>
+<td>jQuery</td>
+<td>OpenJS Foundation, MIT</td>
+<td>Web component needed by Aladin Lite</td>
+<td><a href="https://jquery.com">https://jquery.com</a></td>
+</tr>
+<tr>
+<td>Tencent &quot;Earth&quot; web page</td>
+<td>Tencent</td>
+<td>The Earth on the home screen</td>
+<td><a href="https://wa.qq.com">https://wa.qq.com</a></td>
+</tr>
+</tbody></table></div>
+<h2>Open data</h2>
+<div class="table"><table>
+<thead>
+<tr>
+<th>Name</th>
+<th>Copyright and license</th>
+<th>Used for</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>D3-Celestial star data</td>
+<td>Copyright (c) 2015 Olaf Frohn, BSD 3-Clause</td>
+<td>Star positions, brightness, colors, constellation lines and Chinese names in the sky view, used offline. Based on XHIP (Anderson &amp; Francis, 2012, VizieR V/137D)</td>
+</tr>
+</tbody></table></div>
+<p>More data and image sources are listed in the app under &quot;About Star Map → Data and image sources&quot;.</p>
+
+</body>
+</html>
