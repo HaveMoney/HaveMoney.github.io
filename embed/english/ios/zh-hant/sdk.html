@@ -1,0 +1,139 @@
+<!doctype html>
+<html lang="zh-TW">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex">
+<meta name="legal-version" content="2026-12-27">
+<!-- 由 tusizi.net 根据 src/content/legal 生成，不要在 App 里手改；改源文件后运行 python3 iosApp/scripts/sync_legal.py -->
+<title>世說英語第三方服務和開源清單（iOS 版）</title>
+<style>
+:root{color-scheme:light dark;--ink:#1b1f2e;--muted:#5d6479;--line:#dfe3ec;--link:#2f45b5;--bg:#fff}
+@media (prefers-color-scheme:dark){:root{--ink:#e7e9f2;--muted:#a3a9c2;--line:#2d3350;--link:#9fb4ff;--bg:#0f1222}}
+*{box-sizing:border-box}
+body{margin:0;padding:16px 16px 32px;background:var(--bg);color:var(--ink);font:15px/1.75 -apple-system,"PingFang SC","Noto Sans CJK SC","Noto Sans SC",Roboto,sans-serif;word-wrap:break-word;overflow-wrap:anywhere}
+:lang(zh-TW) body{font-family:-apple-system,"PingFang TC","Noto Sans CJK TC","Noto Sans TC",Roboto,sans-serif}
+h1{font-size:21px;line-height:1.35;margin:0 0 4px}
+h2{font-size:17px;margin:28px 0 8px}
+h3{font-size:15px;margin:20px 0 6px}
+p,ul{margin:0 0 12px}
+ul{padding-left:1.3em}
+li{margin-bottom:6px}
+a{color:var(--link)}
+.updated{color:var(--muted);font-size:13px;margin-bottom:16px}
+.table{overflow-x:auto;margin:0 0 12px}
+table{border-collapse:collapse;min-width:100%;font-size:13px;line-height:1.55}
+th,td{border:1px solid var(--line);padding:6px 8px;text-align:left;vertical-align:top}
+th{white-space:nowrap}
+</style>
+</head>
+<body>
+<h1>世說英語第三方服務和開源清單（iOS 版）</h1>
+<p class="updated">更新日期：2026-12-27</p>
+<p>世說英語 iOS 版沒有接入廣告、統計、推播、登入或支付 SDK，也沒有任何會收集個人資訊的第三方 SDK。本應用如何處理您的資訊，見<a href="privacy.html">隱私政策</a>。</p>
+<h2>連網的第三方服務</h2>
+<p>以下服務透過網路介面呼叫，不接入對方的 SDK，只在您同意連網之後使用。</p>
+<div class="table"><table>
+<thead>
+<tr>
+<th>服務</th>
+<th>主體</th>
+<th>什麼時候用</th>
+<th>傳送的內容</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>有道詞典</td>
+<td>網易有道信息技術（北京）有限公司</td>
+<td>查詞、聽單詞；打開學習首頁、課程、糾音練習和詞根課時，提前下載要用到的單詞錄音</td>
+<td>單詞、IP 位址</td>
+</tr>
+<tr>
+<td>百度翻譯</td>
+<td>北京百度網訊科技有限公司</td>
+<td>點「翻譯」，或把短句填入翻譯框</td>
+<td>要翻譯的文字、IP 位址</td>
+</tr>
+<tr>
+<td>微軟 Azure 語音服務</td>
+<td>微軟公司（Microsoft Corporation）</td>
+<td>聽課文、例句、短句、每日一句</td>
+<td>英文句子、IP 位址；伺服器在日本</td>
+</tr>
+<tr>
+<td>金山詞霸每日一句</td>
+<td>金山詞霸營運方</td>
+<td>打開詞典頁，每天一次</td>
+<td>IP 位址</td>
+</tr>
+</tbody></table></div>
+<h2>打包在應用裡的開源元件</h2>
+<p>只在手機本地執行，不連網，不收集個人資訊。</p>
+<div class="table"><table>
+<thead>
+<tr>
+<th>名稱</th>
+<th>提供方與授權</th>
+<th>用途</th>
+<th>連結</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>Kotlin 標準庫</td>
+<td>JetBrains，Apache 2.0</td>
+<td>拼讀規則和學習進度的計算</td>
+<td><a href="https://kotlinlang.org">https://kotlinlang.org</a></td>
+</tr>
+<tr>
+<td>kotlinx.serialization</td>
+<td>JetBrains，Apache 2.0</td>
+<td>讀取內容檔案和備份</td>
+<td><a href="https://github.com/Kotlin/kotlinx.serialization">https://github.com/Kotlin/kotlinx.serialization</a></td>
+</tr>
+</tbody></table></div>
+<h2>開源內容</h2>
+<div class="table"><table>
+<thead>
+<tr>
+<th>名稱</th>
+<th>版權與授權</th>
+<th>用在哪裡</th>
+<th>連結</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>Phonics App</td>
+<td>cocojojo5213，MIT</td>
+<td>自然拼讀規則</td>
+<td><a href="https://github.com/cocojojo5213/phonics-app">https://github.com/cocojojo5213/phonics-app</a></td>
+</tr>
+<tr>
+<td>Phonics Guide</td>
+<td>samuelhu，MIT</td>
+<td>拼讀入門</td>
+<td><a href="https://github.com/samuelhu/phonics-guide-website">https://github.com/samuelhu/phonics-guide-website</a></td>
+</tr>
+<tr>
+<td>word-root-workshop</td>
+<td>Copyright (c) 2024 乔帮主 (Joe)，MIT</td>
+<td>詞根詞綴</td>
+<td><a href="https://github.com/joeseesun/word-root-workshop">https://github.com/joeseesun/word-root-workshop</a></td>
+</tr>
+<tr>
+<td>Fun English Paradise</td>
+<td>toobey521，MIT</td>
+<td>場景短句</td>
+<td><a href="https://github.com/toobey521/fun-english-paradise">https://github.com/toobey521/fun-english-paradise</a></td>
+</tr>
+</tbody></table></div>
+<p>其他內容的來源，見應用內「我的 → 設定 → 內容來源」。</p>
+<h2>授權全文</h2>
+<p>Apache 2.0 全文見 <a href="https://www.apache.org/licenses/LICENSE-2.0">https://www.apache.org/licenses/LICENSE-2.0</a> 。MIT 授權全文如下，適用於上面標明 MIT 的各項，版權歸各自的作者所有：</p>
+<blockquote>
+<p>Permission is hereby granted, free of charge, to any person obtaining a copy of this software and associated documentation files (the &quot;Software&quot;), to deal in the Software without restriction, including without limitation the rights to use, copy, modify, merge, publish, distribute, sublicense, and/or sell copies of the Software, and to permit persons to whom the Software is furnished to do so, subject to the following conditions:</p>
+<p>The above copyright notice and this permission notice shall be included in all copies or substantial portions of the Software.</p>
+<p>THE SOFTWARE IS PROVIDED &quot;AS IS&quot;, WITHOUT WARRANTY OF ANY KIND, EXPRESS OR IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY, FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM, OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE SOFTWARE.</p>
+</blockquote>
+
+</body>
+</html>
