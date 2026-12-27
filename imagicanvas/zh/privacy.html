@@ -1,0 +1,107 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>ImagiCanvas 隐私政策</title>
+  <style>
+    body { font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+           line-height: 1.6; padding: 16px; color: #1a1a1e; max-width: 720px; margin: 0 auto; }
+    h1 { font-size: 1.25rem; }
+    h2 { font-size: 1rem; margin-top: 1.5rem; }
+    p, li { font-size: 0.95rem; }
+    ul { padding-left: 1.25rem; }
+  </style>
+</head>
+<body>
+  <h1>画想家 / ImagiCanvas 隐私政策</h1>
+  <p>更新日期：2026 年 12 月 27 日</p>
+  <p>画想家（ImagiCanvas）由贵州菟丝子科技有限公司（以下简称「我们」）提供，是一款灵感驱动的创意绘画应用。我们重视您的隐私，并尽力保护您的个人信息。</p>
+
+  <h2>一、我们收集的信息</h2>
+  <ul>
+    <li><strong>本地创作数据</strong>：您的涂鸦草稿、作品、收藏记录保存在设备本地，不会上传至我们的服务器。</li>
+    <li><strong>AI 生图（iOS 版和海外安卓版）</strong>：仅当您主动点击生成并同意后，您填写的描述、所选风格、比例和画质会发送到我们的服务器，用于内容审核和生成图片。生成的图片在服务器暂存 1 天，方便断网后取回。我们用随机生成的匿名编号记录剩余的券，以及使用记录（时间、类型、用券数量和是否成功，不含描述和图片）；用经过加密处理的 IP 摘要限制滥用，摘要最多保留 2 天。</li>
+    <li><strong>应用来源校验</strong>：首次使用上述 AI 生图时，应用会通过苹果或谷歌提供的系统服务，确认自己是从官方应用商店安装的正版应用。</li>
+    <li><strong>举报</strong>：您举报 AI 图片时，我们会收到举报原因、图片编号、匿名编号和图片的描述，用于处理举报和改进审核。图片本身不会上传。</li>
+    <li><strong>AI API Key</strong>：您可以填写自己的 OpenAI API Key，用于 AI 线稿和 AI 生图。Key 仅加密存储在您的设备上。填写后，AI 生图的描述和 AI 线稿的图片会由您的设备直接发送给 OpenAI，不经过我们的服务器。</li>
+    <li><strong>网络内容</strong>：浏览动漫灵感、名画赏析时，应用会从第三方 CDN 或 nekos.best 加载公开图片，不附带您的个人身份信息。与访问任何网站一样，这些服务会收到您的 IP 地址。</li>
+    <li><strong>头像与昵称</strong>：您可以自行设置，仅保存在设备本地，不会上传，其他用户也看不到。</li>
+    <li><strong>AI 线稿</strong>：仅当您主动点击生成并同意后，当前图片才会发送给 OpenAI，用于内容审核和重画线稿。未填写自己的 API Key 时，图片经由我们运行在 Cloudflare 上的服务器转发，服务器不保存原图，生成的线稿最多暂存 1 天，供断网后取回。发送前会缩小图片并去除拍摄时间、位置等附加信息。生成结果保存在设备本地。</li>
+    <li><strong>错误记录</strong>：应用出错时，会把错误的技术信息、时间和应用版本保存在设备本地，最多保留最近 5 条、30 天，不会自动上传。</li>
+    <li><strong>意见反馈</strong>：您给我们发邮件时，我们会收到您的邮箱地址和邮件内容，仅用于回复和处理问题。应用会在邮件里预先填好应用版本、系统版本、界面语言和用户编号；是否附上错误记录由您选择。发送前您可以查看、修改或删除这些内容。</li>
+  </ul>
+  <p>本应用<strong>无需注册或登录</strong>，我们不会收集手机号、邮箱等账户信息。</p>
+
+  <h2>二、权限说明</h2>
+  <ul>
+    <li><strong>网络</strong>：加载灵感图片、AI 生图、动漫 API，以及国内安卓版的广告。</li>
+    <li><strong>相机</strong>：仅在使用「临摹学画」时开启，用于将线稿叠加在纸面画面上，以及在您点击拍照时记录完成的作品。画面只在设备本地处理，不录音、不上传。</li>
+    <li><strong>相册 / 照片</strong>：保存作品到相册、从相册选取图片进行线稿转换。</li>
+  </ul>
+
+  <h2>三、第三方服务</h2>
+  <ul>
+    <li><strong>Cloudflare</strong>：运行我们的 AI 生图和 AI 线稿服务器，并生成「标准」画质的图片（iOS 版和海外安卓版）。</li>
+    <li><strong>OpenAI</strong>：审核 AI 生图的描述和图片、AI 线稿的图片，生成「精细」画质的图片和 AI 线稿；以及处理您使用自己的 API Key 发起的 AI 生图和 AI 线稿。</li>
+    <li><strong>苹果 App Attest、谷歌 Play Integrity</strong>：校验应用来源（分别用于 iOS 版和海外安卓版）。</li>
+    <li><strong>nekos.best</strong>：动漫灵感图片公开 API。</li>
+    <li><strong>Wikimedia Commons</strong>：名画赏析图片资源。</li>
+    <li><strong>Cloudinary、WikiArt</strong>：精选名画与画家头像图片的托管服务。</li>
+  </ul>
+  <h3>广告（仅国内安卓版）</h3>
+  <p>iOS 版和海外安卓版不含广告。国内安卓版接入了<strong>穿山甲</strong>和<strong>优量汇</strong>两家广告 SDK。您主动选择看广告换取临摹次数时，应用会从中随机选择一家展示激励视频，加载失败时改用另一家。两家 SDK 都只在您同意本政策后才会启动。</p>
+  <h4>穿山甲广告 SDK</h4>
+  <ul>
+    <li><strong>提供方</strong>：北京巨量引擎网络技术有限公司及其关联方。</li>
+    <li><strong>处理的信息</strong>：OAID、Android ID 等设备标识，设备品牌型号、操作系统版本、屏幕信息，网络类型与 IP 地址，应用包名与版本，广告展示和点击记录。</li>
+    <li><strong>用途</strong>：广告投放、效果统计与反作弊。</li>
+    <li><strong>隐私政策</strong>：https://www.csjplatform.com/privacy/partner</li>
+  </ul>
+  <h4>优量汇 SDK</h4>
+  <ul>
+    <li><strong>提供方</strong>：深圳市腾讯计算机系统有限公司。</li>
+    <li><strong>处理的信息</strong>：OAID、Android ID 等设备标识，设备制造商、品牌型号、操作系统版本、屏幕信息、时区，网络类型、运营商与 IP 地址，应用包名与版本，广告展示和点击记录。</li>
+    <li><strong>用途</strong>：广告投放、广告归因、广告监测与反作弊。</li>
+    <li><strong>隐私政策</strong>：https://qzs.gdtimg.com/union/res/union_cdn/page/dev_rules/ylh_sdk_privacy_statement.html</li>
+  </ul>
+  <p>我们没有向两家 SDK 提供位置权限，并关闭了 IMEI 和已安装应用列表的读取授权。若您点击下载类广告并选择安装，系统会请求「安装应用」权限，您可以拒绝。</p>
+  <p>您可以在「设置 → 隐私 → 个性化广告」中关闭个性化推荐。关闭后仍会看到广告，但不再基于您的兴趣推荐。</p>
+
+  <h2>四、数据存储与安全</h2>
+  <p>创作数据、设置与收藏均存储在设备本地，卸载应用时会一并清除。如果您开启了系统的云备份，它们可能包含在您自己的备份里。AI API Key 和匿名凭证使用系统安全存储保存；在 iOS 上，卸载应用后它们可能仍留在系统钥匙串中，您可以在卸载前到「设置」里删除 API Key。应用与服务器之间的传输均经过加密。</p>
+  <p>我们收到的数据保存期限如下：</p>
+  <ul>
+    <li><strong>生成的图片和线稿</strong>：约 1 天后自动删除。</li>
+    <li><strong>IP 摘要</strong>：最多 2 天。</li>
+    <li><strong>使用记录</strong>：保留 90 天，过期记录在您下次使用 AI 功能时清除。</li>
+    <li><strong>匿名编号和剩余的券</strong>：保留到您申请删除为止。</li>
+    <li><strong>反馈邮件</strong>：在处理问题所需的期间内保留，您可以申请提前删除。</li>
+    <li><strong>举报记录</strong>：在处理举报和改进审核所需的期间内保留，您可以申请提前删除。</li>
+  </ul>
+  <p>Cloudflare、OpenAI 等服务商会按照各自的政策处理和保留数据。</p>
+
+  <h2>五、数据跨境</h2>
+  <p>AI 功能由 Cloudflare 和 OpenAI 提供支持，它们的服务器可能位于美国等您所在国家或地区以外的地方。使用 AI 功能时，上文所述的描述或图片会传输到这些地方处理。如果您不希望这样，可以不使用 AI 功能，其他功能不受影响。</p>
+
+  <h2>六、您的权利</h2>
+  <ul>
+    <li><strong>查阅、更正和删除</strong>：设备上的内容可以直接在应用内修改或删除。如需查阅或删除服务器上与您的匿名编号有关的数据，请发邮件给我们，并附上用户编号（即匿名编号，在「我的 AI 券」页面点「联系我们」可以看到）；我们会在 30 天内答复。删除后，剩余的券会一并失效。</li>
+    <li><strong>撤回同意</strong>：您可以随时停止使用 AI 功能，或在系统设置里关闭相机、照片权限。撤回不影响此前已进行的处理。</li>
+    <li><strong>其他权利</strong>：根据您所在地的法律，您还可能有权限制或反对处理、获取数据副本，以及向当地的监管机构投诉。</li>
+  </ul>
+  <p>我们不出售您的个人信息，也不会用您的描述或图片训练自己的模型。</p>
+
+  <h2>七、未成年人</h2>
+  <p>本应用不面向 13 岁以下的儿童，我们不会有意收集他们的个人信息。如果您发现儿童向我们提供了信息，请联系我们删除。若您为未成年人，请在监护人同意与指导下使用本应用；使用 AI 生图前必须取得监护人同意。</p>
+
+  <h2>八、联系我们</h2>
+  <p>
+    官网：<a href="https://tusizi.net">https://tusizi.net</a><br />
+    邮箱：434739887@qq.com
+  </p>
+
+  <h2>九、政策更新</h2>
+  <p>我们可能适时更新本政策。更新后继续使用本应用，即表示您同意修订后的政策。</p>
+</body>
+</html>
