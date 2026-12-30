@@ -15,7 +15,7 @@
 </head>
 <body>
   <h1>ImagiCanvas Privacy Policy</h1>
-  <p>Last updated: December 28, 2026</p>
+  <p>Last updated: December 30, 2026</p>
   <p>ImagiCanvas is a creative drawing app provided by 贵州菟丝子科技有限公司 ("we"). We take your privacy seriously and work to protect your personal information.</p>
 
   <h2>1. Information we handle</h2>
@@ -23,10 +23,11 @@
     <li><strong>Your creations</strong>: Drafts, artworks and favorites are stored on your device and are not uploaded to our servers.</li>
     <li><strong>Where AI features are offered</strong>: AI features are not offered on the App Store in mainland China, and the iOS version downloaded there does not collect or send any of the AI-related information described below. When the iOS version starts, it reads the country or region of the App Store and uses it only on your device to decide whether to show AI features.</li>
     <li><strong>AI image generation</strong>: Only when you tap to create a picture and agree, your description and the style, ratio and quality you chose are sent to our server for safety checks and to create the picture. The picture is kept on the server for 1 day so it can be recovered if your connection drops. We use a random anonymous ID to keep track of your remaining AI passes and your usage history (time, type, passes used and whether it succeeded, without descriptions or pictures), and a keyed digest of your IP address, kept for up to 2 days, to limit abuse.</li>
-    <li><strong>App verification</strong>: The first time you use AI image generation, the app uses a system service from Apple or Google to confirm that it is a genuine copy installed from the official store.</li>
-    <li><strong>Reports</strong>: When you report an AI picture, we receive your reason, the picture's ID, your anonymous ID and the picture's description, so we can handle the report and improve moderation. The picture itself is not uploaded.</li>
-    <li><strong>AI API key</strong>: You can add your own OpenAI API key for AI line art and AI image generation. It is stored encrypted on your device. When a key is set, your AI image descriptions and the pictures you turn into AI line art are sent directly from your device to OpenAI and do not pass through our server.</li>
-    <li><strong>Online content</strong>: When you browse anime inspiration or masterpieces, the app loads public images from third-party CDNs or nekos.best without attaching your personal identity. As with any website, those services receive your IP address.</li>
+    <li><strong>App verification</strong>: The first time you use an AI feature or send a report, the app uses a system service from Apple or Google to confirm that it is a genuine copy installed from the official store.</li>
+    <li><strong>Reports</strong>: When you report a picture, we receive your reason and your anonymous ID. For AI pictures and AI line art we also receive the picture and its description; for gallery pictures, only the picture's address. We use this to handle the report and improve moderation.</li>
+    <li><strong>Rule violations</strong>: When content you submit to the AI features is blocked for breaking our rules, we record the time and the type of violation under your anonymous ID, without the description or picture, so we can turn off AI features after repeated violations.</li>
+    <li><strong>AI API key</strong>: You can add your own OpenAI API key for AI line art and AI image generation. It is stored encrypted on your device. When a key is set, your device creates AI pictures and AI line art directly with OpenAI. Before and after, the description and pictures also pass through our server for a safety check by OpenAI. We do not store them, and your key is never sent to us.</li>
+    <li><strong>Online content</strong>: When you browse anime inspiration or masterpieces, the app loads public images from third-party CDNs or nekos.best without attaching your personal identity. As with any website, those services receive your IP address. When the app starts, it also downloads a list of pictures we have taken down from our server, without sending any information about you.</li>
     <li><strong>Profile photo and nickname</strong>: Optional. They are stored only on your device, never uploaded, and not visible to other users.</li>
     <li><strong>AI line art</strong>: Only when you tap to create it and agree, the current picture is sent to OpenAI for content checks and redrawing. If you have not added your own API key, it passes through our server, which runs on Cloudflare. The server does not store the picture and keeps the finished line art for up to 1 day so that it can be fetched again after a lost connection. The picture is scaled down first, and embedded details such as time and location are removed. The result is stored on your device.</li>
     <li><strong>Error log</strong>: When something goes wrong, the app stores technical details of the error, the time and the app version on your device. It keeps at most the latest 5 entries for 30 days and never uploads them automatically.</li>
@@ -61,7 +62,8 @@
     <li><strong>Usage history</strong>: 90 days. Expired entries are cleared the next time you use the AI features.</li>
     <li><strong>Anonymous ID and remaining passes</strong>: until you ask us to delete them.</li>
     <li><strong>Feedback emails</strong>: for as long as needed to resolve the issue. You can ask us to delete them sooner.</li>
-    <li><strong>Reports</strong>: for as long as needed to handle the report and improve moderation. You can ask us to delete them sooner.</li>
+    <li><strong>Reports</strong>: for as long as needed to handle the report and improve moderation. Pictures sent with a report are deleted once it is handled. You can ask us to delete reports sooner.</li>
+    <li><strong>Rule violations</strong>: 1 year. If AI features were turned off permanently, that status is kept until you ask us to review it.</li>
   </ul>
   <p>Providers such as Cloudflare and OpenAI process and keep data under their own policies.</p>
 
